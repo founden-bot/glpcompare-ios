@@ -1,0 +1,7 @@
+built after 182 s
+dark: the robot did not start, again
+dark exit 0 after 556 s
+Test Case '-[GLPcompareUITests.LookTests testDark]' passed (122.270 seconds).
+large exit 0 after 708 s
+Test Case '-[GLPcompareUITests.LookTests testLarge]' passed (113.682 seconds).
+exit 0 after 715 s
