@@ -1,0 +1,13 @@
+built after 1000 s
+shots exit 65 after 1507 s
+Test Case '-[GLPcompareUITests.StoreTests testPictures]' failed (137.144 seconds).
+UITests/WalkTests.swift:145: error: -[GLPcompareUITests.StoreTests testPictures] : Failed to tap "See all 258 sellers" Button: Timed out while synthesizing event.
+film exit 65 after 1812 s
+Test Case '-[GLPcompareUITests.FilmTests testFilm]' failed (72.386 seconds).
+UITests/WalkTests.swift:35: error: -[GLPcompareUITests.FilmTests testFilm] : XCTAssertTrue failed
+/tmp/steps.sh: line 62: 46282 Killed: 9               avconvert --source /tmp/film.mov --preset Preset1280x720 --output $OUT/film.mp4 --replace > /tmp/conv.log 2>&1
+-rw-r--r--@ 1 runner  wheel  3105805 Dec 22 17:33 /tmp/film.mov
+-rw-r--r--@ 1 runner  wheel  3105805 Dec 22 17:33 /tmp/out/film.mov
+-rw-r--r--  1 runner  wheel        0 Dec 22 17:33 /tmp/out/film.mp4
+-rw-r--r--  1 runner  wheel   400534 Dec 22 17:33 /tmp/out/film.mp4.sb-aa7c4aaf-ed2Z2b
+exit 137 after 1919 s

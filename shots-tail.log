@@ -1,0 +1,85 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GLPcompare.xcodeproj -scheme GLPcompare -destination "platform=iOS Simulator,id=0AA1F280-BBF7-4AF3-B47D-5C7929129639" -derivedDataPath /tmp/dd "-only-testing:GLPcompareUITests/StoreTests" -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 300 -maximum-test-execution-time-allowance 300 -resultBundlePath /tmp/shots.xcresult
+
+Writing result bundle at path:
+	/tmp/shots.xcresult
+
+2026-12-22 17:22:22.629657+0000 GLPcompareUITests-Runner[25954:78675] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-22 17:22:49.520.
+Test Suite 'GLPcompareUITests.xctest' started at 2026-12-22 17:22:49.522.
+Test Suite 'StoreTests' started at 2026-12-22 17:22:49.524.
+Test Case '-[GLPcompareUITests.StoreTests testPictures]' started.
+    t =     0.01s Start Test at 2026-12-22 17:22:49.531
+    t =     1.19s Set Up
+    t =     1.20s Open co.glpcompare.app
+    t =     1.20s     Launch co.glpcompare.app
+2026-12-22 17:23:02.794 xcodebuild[22055:69493] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 17:23:02.795 xcodebuild[22055:69493] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    27.93s         Setting up automation session
+    t =    38.62s         Wait for co.glpcompare.app to idle
+    t =    47.45s Waiting 30.0s for "Your refill" NavigationBar to exist
+    t =    48.48s     Checking `Expect predicate `existsNoRetry == 1` for object "Your refill" NavigationBar`
+    t =    48.48s         Checking existence of `"Your refill" NavigationBar`
+    t =    54.81s Added attachment named 'shot1'
+    t =    54.84s Waiting 3.0s for Any (First Match) to exist
+    t =    55.84s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    55.84s         Checking existence of `Any (First Match)`
+    t =    57.58s Find the Any (First Match)
+    t =    59.55s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    60.58s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    60.58s         Checking existence of `"See all 258 sellers" Button`
+    t =    62.04s Find the "See all 258 sellers" Button
+    t =    64.11s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    65.15s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    65.15s         Checking existence of `"See all 258 sellers" Button`
+    t =    66.45s Find the "See all 258 sellers" Button
+    t =    68.20s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    69.23s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    69.23s         Checking existence of `"See all 258 sellers" Button`
+    t =    70.86s Find the "See all 258 sellers" Button
+    t =    72.79s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    73.81s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    73.81s         Checking existence of `"See all 258 sellers" Button`
+    t =    75.13s Find the "See all 258 sellers" Button
+    t =    76.81s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    77.83s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    77.83s         Checking existence of `"See all 258 sellers" Button`
+    t =    79.08s Find the "See all 258 sellers" Button
+    t =    80.67s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    81.70s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    81.70s         Checking existence of `"See all 258 sellers" Button`
+    t =    82.58s Find the "See all 258 sellers" Button
+    t =    83.57s Waiting 3.0s for "See all 258 sellers" Button to exist
+    t =    84.59s     Checking `Expect predicate `existsNoRetry == 1` for object "See all 258 sellers" Button`
+    t =    84.59s         Checking existence of `"See all 258 sellers" Button`
+    t =    85.45s Find the "See all 258 sellers" Button
+    t =    86.68s Tap "See all 258 sellers" Button
+    t =    86.68s     Wait for co.glpcompare.app to idle
+    t =    86.69s     Find the "See all 258 sellers" Button
+    t =    87.69s     Check for interrupting elements affecting "See all 258 sellers" Button
+    t =    88.46s     Synthesize event
+    t =   118.59s         Failed: Timed out while synthesizing event.
+    t =   118.59s         Requesting snapshot of accessibility hierarchy for app with pid 27323
+/Users/runner/work/glpcompare-ios/glpcompare-ios/UITests/WalkTests.swift:145: error: -[GLPcompareUITests.StoreTests testPictures] : Failed to tap "See all 258 sellers" Button: Timed out while synthesizing event.
+    t =   135.43s Tear Down
+Test Case '-[GLPcompareUITests.StoreTests testPictures]' failed (137.144 seconds).
+Test Suite 'StoreTests' failed at 2026-12-22 17:25:06.676.
+	 Executed 1 test, with 1 failure (0 unexpected) in 137.144 (137.152) seconds
+Test Suite 'GLPcompareUITests.xctest' failed at 2026-12-22 17:25:06.678.
+	 Executed 1 test, with 1 failure (0 unexpected) in 137.144 (137.156) seconds
+Test Suite 'Selected tests' failed at 2026-12-22 17:25:06.682.
+	 Executed 1 test, with 1 failure (0 unexpected) in 137.144 (137.162) seconds
+2026-12-22 17:27:53.755 xcodebuild[22055:69493] [MT] IDETestOperationsObserverDebug: 414.045 elapsed -- Testing started completed.
+2026-12-22 17:27:53.756 xcodebuild[22055:69493] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 17:27:53.756 xcodebuild[22055:69493] [MT] IDETestOperationsObserverDebug: 414.045 sec, +414.045 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/shots.xcresult
+
+Failing tests:
+	StoreTests.testPictures()
+
+** TEST EXECUTE FAILED **
+
+Testing started

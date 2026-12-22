@@ -1,0 +1,85 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project GLPcompare.xcodeproj -scheme GLPcompare -destination "platform=iOS Simulator,id=0AA1F280-BBF7-4AF3-B47D-5C7929129639" -derivedDataPath /tmp/dd "-only-testing:GLPcompareUITests/FilmTests" -parallel-testing-enabled NO -test-timeouts-enabled YES -default-test-execution-time-allowance 300 -maximum-test-execution-time-allowance 300 -resultBundlePath /tmp/film.xcresult
+
+Writing result bundle at path:
+	/tmp/film.xcresult
+
+2026-12-22 17:29:40.349910+0000 GLPcompareUITests-Runner[37591:109410] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-22 17:29:47.769.
+Test Suite 'GLPcompareUITests.xctest' started at 2026-12-22 17:29:47.780.
+Test Suite 'FilmTests' started at 2026-12-22 17:29:47.830.
+Test Case '-[GLPcompareUITests.FilmTests testFilm]' started.
+    t =     0.01s Start Test at 2026-12-22 17:29:47.843
+    t =     0.06s Set Up
+    t =     0.06s Open co.glpcompare.app
+    t =     0.07s     Launch co.glpcompare.app
+2026-12-22 17:29:48.343 xcodebuild[36401:106201] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-22 17:29:48.344 xcodebuild[36401:106201] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    20.92s         Setting up automation session
+    t =    40.86s         Wait for co.glpcompare.app to idle
+    t =    48.20s Waiting 30.0s for "Know what your next refill costs" StaticText to exist
+    t =    49.24s     Checking `Expect predicate `existsNoRetry == 1` for object "Know what your next refill costs" StaticText`
+    t =    49.24s         Checking existence of `"Know what your next refill costs" StaticText`
+    t =    58.55s Tap Button (First Match)
+    t =    58.55s     Wait for co.glpcompare.app to idle
+    t =    58.57s     Find the Button (First Match)
+    t =    59.09s     Check for interrupting elements affecting "Compounded tirzepatide" Button
+    t =    59.32s     Synthesize event
+    t =    59.79s     Wait for co.glpcompare.app to idle
+    t =    60.30s Waiting 10.0s for "10 mg a week" Button to exist
+    t =    61.32s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    61.32s         Checking existence of `"10 mg a week" Button`
+    t =    62.18s         Capturing element debug description
+    t =    62.37s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    62.38s         Checking existence of `"10 mg a week" Button`
+    t =    62.48s         Capturing element debug description
+    t =    63.30s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    63.31s         Checking existence of `"10 mg a week" Button`
+    t =    63.47s         Capturing element debug description
+    t =    64.30s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    64.31s         Checking existence of `"10 mg a week" Button`
+    t =    64.40s         Capturing element debug description
+    t =    65.31s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    65.31s         Checking existence of `"10 mg a week" Button`
+    t =    65.69s         Capturing element debug description
+    t =    66.30s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    66.31s         Checking existence of `"10 mg a week" Button`
+    t =    66.43s         Capturing element debug description
+    t =    67.31s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    67.32s         Checking existence of `"10 mg a week" Button`
+    t =    67.55s         Capturing element debug description
+    t =    68.36s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    68.36s         Checking existence of `"10 mg a week" Button`
+    t =    68.48s         Capturing element debug description
+    t =    69.37s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    69.37s         Checking existence of `"10 mg a week" Button`
+    t =    69.48s         Capturing element debug description
+    t =    70.31s     Checking `Expect predicate `existsNoRetry == 1` for object "10 mg a week" Button`
+    t =    70.31s         Checking existence of `"10 mg a week" Button`
+    t =    70.42s         Capturing element debug description
+    t =    70.43s     Checking existence of `"10 mg a week" Button`
+    t =    70.57s Collecting debug information to assist test failure triage
+    t =    70.58s     Requesting snapshot of accessibility hierarchy for app with pid 38407
+/Users/runner/work/glpcompare-ios/glpcompare-ios/UITests/WalkTests.swift:35: error: -[GLPcompareUITests.FilmTests testFilm] : XCTAssertTrue failed
+    t =    70.95s Tear Down
+Test Case '-[GLPcompareUITests.FilmTests testFilm]' failed (72.386 seconds).
+Test Suite 'FilmTests' failed at 2026-12-22 17:31:00.249.
+	 Executed 1 test, with 1 failure (0 unexpected) in 72.386 (72.419) seconds
+Test Suite 'GLPcompareUITests.xctest' failed at 2026-12-22 17:31:00.258.
+	 Executed 1 test, with 1 failure (0 unexpected) in 72.386 (72.478) seconds
+Test Suite 'Selected tests' failed at 2026-12-22 17:31:00.261.
+	 Executed 1 test, with 1 failure (0 unexpected) in 72.386 (72.492) seconds
+2026-12-22 17:33:12.040 xcodebuild[36401:106201] [MT] IDETestOperationsObserverDebug: 245.355 elapsed -- Testing started completed.
+2026-12-22 17:33:12.041 xcodebuild[36401:106201] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-22 17:33:12.041 xcodebuild[36401:106201] [MT] IDETestOperationsObserverDebug: 245.355 sec, +245.355 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/film.xcresult
+
+Failing tests:
+	FilmTests.testFilm()
+
+** TEST EXECUTE FAILED **
+
+Testing started
