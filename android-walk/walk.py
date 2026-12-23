@@ -51,6 +51,8 @@ def tap(words, **how):
 
 
 def swipe(x1, y1, x2, y2):
+    # Measured on a 1080 x 2400 screen, so in that screen's shares on any other.
+    x1, x2, y1, y2 = (round(v) for v in (x1 * WIDE / 1080, x2 * WIDE / 1080, y1 * TALL / 2400, y2 * TALL / 2400))
     adb("shell", "input", "swipe", *map(str, (x1, y1, x2, y2)), "450")
     time.sleep(1.1)
 
@@ -63,7 +65,8 @@ def chip(words, beside):
             return tap(words)
         row = look(beside, 5)
         y = (row[1] + row[3]) // 2 if row else y
-        swipe(*((900, y, 250, y) if turn < 5 else (250, y, 900, y)))
+        at = round(y * 2400 / TALL)
+        swipe(*((900, at, 250, at) if turn < 5 else (250, at, 900, at)))
     tap(words)
 
 
@@ -71,6 +74,7 @@ def shot(name):
     open(f"{OUT}/{name}.png", "wb").write(adb("exec-out", "screencap", "-p", binary=True))
 
 
+WIDE, TALL = map(int, re.findall(r"(\d+)x(\d+)", adb("shell", "wm", "size"))[-1])
 PRICE = re.compile(r"^(From )?\$[\d,.]+.*(a month|days|weeks|pens|tablets)")
 adb("root"); time.sleep(4)
 # Chrome's own welcome screens are the phone's, not the app's: a reader has long passed them.

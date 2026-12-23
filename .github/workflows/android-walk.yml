@@ -2,6 +2,11 @@
 name: android-walk
 on:
   workflow_dispatch:
+    inputs:
+      api: { type: string, default: "36", description: "Android's API level" }
+      profile: { type: string, default: pixel_7, description: "The phone" }
+      font: { type: string, default: "1.0", description: "The reader's text size, 1.0 is the phone's own" }
+run-name: "walk ${{ inputs.profile }} api ${{ inputs.api }} text ${{ inputs.font }}"
 permissions: { contents: write }
 jobs:
   walk:
@@ -22,15 +27,15 @@ jobs:
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 36
+          api-level: ${{ inputs.api }}
           target: google_apis
           arch: x86_64
-          profile: pixel_7
+          profile: ${{ inputs.profile }}
           cores: 4
           ram-size: 4096M
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: python3 -u android-walk/walk.py out > out/walk.log 2>&1; cat out/walk.log; grep -q "^WALK DONE" out/walk.log
+          script: adb shell settings put system font_scale ${{ inputs.font }}; python3 -u android-walk/walk.py out > out/walk.log 2>&1; cat out/walk.log; grep -q "^WALK DONE" out/walk.log
       - name: Keep what it saw
         if: always()
-        run: gh release create "android-walk-${GITHUB_RUN_NUMBER}" out/* --title "Android walk ${GITHUB_RUN_NUMBER}" --notes "From first open to the page a price leads to."
+        run: gh release create "android-walk-${GITHUB_RUN_NUMBER}" out/* --title "Android walk ${GITHUB_RUN_NUMBER}: ${{ inputs.profile }}, API ${{ inputs.api }}, text ${{ inputs.font }}" --notes "From first open to the page a price leads to."
