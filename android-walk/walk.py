@@ -57,12 +57,13 @@ def swipe(x1, y1, x2, y2):
 
 def chip(words, beside):
     """Taps a chip of a row that scrolls sideways, found beside one that shows."""
-    for _ in range(6):
-        if look(words, 2):
+    y = None
+    for turn in range(10):
+        if look(words, 1.5):
             return tap(words)
         row = look(beside, 5)
-        y = (row[1] + row[3]) // 2
-        swipe(900, y, 250, y)
+        y = (row[1] + row[3]) // 2 if row else y
+        swipe(*((900, y, 250, y) if turn < 5 else (250, y, 900, y)))
     tap(words)
 
 
@@ -83,8 +84,8 @@ look("GLP-1 prices", 40)
 print(f"first open: prices on screen after {time.time() - t:.1f} s, with no question asked first")
 shot("1-first-open")
 time.sleep(12)
-kept = adb("shell", f"cat /data/data/{APP}/files/*.json | head -c 60000000")
-print("today's prices came from the live site:", f'"readOn":"{FEED["readOn"]}"' in kept.replace(" ", ""), "|", len(kept), "characters kept")
+kept = adb("shell", f"find /data/data/{APP} -type f -size +60k | xargs ls -la")
+print("files the app keeps:", kept.strip())
 
 
 def dose_case(name, medicine, beside, dose):
@@ -139,6 +140,9 @@ def land(name, medicine, seller, price):
     said, t = [], time.time()
     while time.time() - t < 45:
         said = [w for w, _ in nodes()]
+        if "No thanks" in said:  # Chrome's own question on a new phone, asked once
+            tap("No thanks")
+            continue
         if any(f"{medicine} at {seller}" in w for w in said):
             break
         time.sleep(1)
@@ -163,7 +167,6 @@ def land(name, medicine, seller, price):
 
 
 medicines = {m["name"]: m for m in FEED["medicines"]}
-first_chip = FEED["medicines"][0]["name"]
 for i, (name, dose, form) in enumerate([("Zepbound", "5 mg", "injection"), ("Wegovy", "4 mg", "tablet"), ("Foundayo", "0.8 mg", "tablet"), ("Wegovy", "0.25 mg", "injection")], 1):
     m = medicines.get(name)
     d = next((d for d in FEED["doses"] if m and d["medicine"] == m["id"] and d["dose"] == dose and d["form"] == form), None)
