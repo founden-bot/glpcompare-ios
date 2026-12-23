@@ -161,13 +161,13 @@ def land(name, medicine, seller, price):
     shot(f"{name}-page")
     said = [w for w, _ in nodes()]
     for _ in range(3):
-        if any(re.search(r"^Get this price|You order this one from", w) for w in said):
+        if any(re.search(r"^Get this price|You order this one from|opens in a new tab", w) for w in said):
             break
         swipe(540, 1700, 540, 900)
         said += [w for w, _ in nodes()]
         shot(f"{name}-page-2")
     right = any(f"{medicine} at {seller}" in w for w in said)
-    way = [w for w in said if re.search(r"^Get this price|You order this one from", w)]
+    way = [w for w in said if re.search(r"^Get this price|You order this one from|opens in a new tab", w)]
     print(f"{name}: {seller}, {price} | page names it: {right} after {took:.0f} s | way on: {way[:2]}")
     if not (right and way):
         problems.append(f"{name}: page for {seller} read {said[:25]}")
