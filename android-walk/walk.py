@@ -99,7 +99,8 @@ def dose_case(name, medicine, beside, dose):
         seen = [w for w, _ in nodes()]
         shown = next((w for w in (f"{s['dose']} pill" if s["form"] == "tablet" else s["dose"] for s in steps) if w in seen), first)
         chip(words, shown)
-    title = look(f"{medicine['name']} {words}, lowest first", 8)
+    title_words = f"{medicine['name']} {words}, lowest first"
+    title = look(title_words, 8)
     if not title:
         problems.append(f"{name}: no list for {medicine['name']} {words}")
         return shot(f"{name}-list")
@@ -120,7 +121,7 @@ def dose_case(name, medicine, beside, dose):
     adb("shell", "input", "keyevent", "BACK"); time.sleep(1.2)
     seen, still = set(), 0
     look(re.compile("lowest first$"), 8)
-    for _ in range(25):
+    for _ in range(40):
         now = {w for w, _ in nodes()} & wanted
         still = still + 1 if now <= seen else 0
         seen |= now
@@ -130,7 +131,10 @@ def dose_case(name, medicine, beside, dose):
     print(f"{name}: {medicine['name']} {words} lists {len(seen)} of the {len(wanted)} sellers in today's prices", sorted(wanted - seen))
     if wanted - seen:
         problems.append(f"{name}: not listed {sorted(wanted - seen)}")
-    for _ in range(8):
+    # Back to the top, however long the list is: the medicines sit above it.
+    for _ in range(40):
+        if look(title_words, 0.1) and look(beside, 0.1):
+            break
         swipe(540, 700, 540, 1900)
 
 
