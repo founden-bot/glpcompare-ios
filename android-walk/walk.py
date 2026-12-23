@@ -131,9 +131,11 @@ def dose_case(name, medicine, beside, dose):
     print(f"{name}: {medicine['name']} {words} lists {len(seen)} of the {len(wanted)} sellers in today's prices", sorted(wanted - seen))
     if wanted - seen:
         problems.append(f"{name}: not listed {sorted(wanted - seen)}")
-    # Back to the top, however long the list is: the medicines sit above it.
+    # Back to the top, however long the list is: the medicines sit above its title, and a seller's row names one too.
     for _ in range(40):
-        if look(title_words, 0.1) and look(beside, 0.1):
+        here = nodes()
+        top = next((b[1] for w, b in here if w == title_words), None)
+        if top and any(beside.search(w) and b[3] <= top for w, b in here):
             break
         swipe(540, 700, 540, 1900)
 
