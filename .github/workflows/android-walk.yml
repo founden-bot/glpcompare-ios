@@ -38,4 +38,4 @@ jobs:
           script: adb shell settings put system font_scale ${{ inputs.font }}; python3 -u android-walk/walk.py out > out/walk.log 2>&1; cat out/walk.log; grep -q "^WALK DONE" out/walk.log
       - name: Keep what it saw
         if: always()
-        run: gh release create "android-walk-${GITHUB_RUN_NUMBER}" out/* --title "Android walk ${GITHUB_RUN_NUMBER}: ${{ inputs.profile }}, API ${{ inputs.api }}, text ${{ inputs.font }}" --notes "From first open to the page a price leads to."
+        run: gh release create "android-walk-${GITHUB_RUN_NUMBER}" out/* --title "Android walk ${GITHUB_RUN_NUMBER}, ${{ inputs.profile }}, API ${{ inputs.api }}, text ${{ inputs.font }}" --notes "From first open to the page a price leads to."
