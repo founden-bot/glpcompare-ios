@@ -1,17 +1,2 @@
-xy 0.5 0.754
-sleep 8
-see link-safari
-open http://localhost:8123/page.html?seq=1&hour=10&n=5
-sleep 6
-tap WAY A data link
-sleep 7
-tap Shot day A
-sleep 4
-tap Update Event
-sleep 5
-see update-1
-maybe Update This Event Only
-maybe Update All Future Events
-maybe Save for Future Events
-sleep 4
-see update-2
+sleep 2
+quit
