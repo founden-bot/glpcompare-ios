@@ -15,9 +15,10 @@ const P=new URLSearchParams(location.search), SEQ=+(P.get('seq')||0), HOUR=+(P.g
 const URLR='http://localhost:8123/page.html#r=eyJ2IjoxfQ-'+'abcdefghij'.repeat(29)+'-END';
 function fold(s){let o=[];while(s.length>75){const c=o.length?74:75;o.push(s.slice(0,c));s=s.slice(c)}o.push(s);return o.join('\r\n ')}
 function ics(w){const h=String(HOUR).padStart(2,'0');return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//try//shot//EN','CALSCALE:GREGORIAN',
-'BEGIN:VEVENT','UID:weekly-'+w+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20261231T'+h+'0000','DURATION:PT15M','RRULE:FREQ=WEEKLY','SUMMARY:Shot day '+w,'URL:'+URLR,'DESCRIPTION:'+URLR,
+'BEGIN:VEVENT','UID:weekly-'+w+tag+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20261231T'+h+'0000','DURATION:PT15M','RRULE:FREQ=WEEKLY','SUMMARY:Shot day '+w+tag,'URL:'+URLR,'DESCRIPTION:'+URLR,
 'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Shot day','TRIGGER:PT0M','END:VALARM','END:VEVENT',
-'BEGIN:VEVENT','UID:supply-'+w+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20270114T'+h+'0000','DURATION:PT15M','SUMMARY:Order the next supply '+w,'END:VEVENT','END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
+'BEGIN:VEVENT','UID:supply-'+w+tag+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20270114T'+h+'0000','DURATION:PT15M','SUMMARY:Order the next supply '+w+tag,'END:VEVENT','END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
+const tag=P.get('tag')||'';
 const data=w=>'data:text/calendar;charset=utf-8,'+encodeURIComponent(ics(w));
 const blob=w=>URL.createObjectURL(new Blob([ics(w)],{type:'text/calendar'}));
 const $=id=>document.getElementById(id);
