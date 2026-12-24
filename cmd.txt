@@ -1,12 +1,49 @@
 tap Add All
-sleep 5
-shot A-2
+sleep 4
 maybe Done
-sleep 3
-shot A-3
+sleep 2
 open http://localhost:8123/page.html
 sleep 5
-tap WAY B blob link
+tap WAY C blob download
 sleep 7
-shot B-1
-tree B-1
+shot C-1
+maybe Add All
+sleep 4
+shot C-2
+maybe Done
+sleep 2
+shot C-3
+open http://localhost:8123/page.html
+sleep 5
+tap WAY D location data
+sleep 7
+shot D-1
+maybe Add All
+sleep 4
+shot D-2
+maybe Done
+sleep 2
+shot D-3
+open http://localhost:8123/page.html
+sleep 5
+tap WAY E worker link
+sleep 7
+shot E-1
+maybe Add All
+sleep 4
+shot E-2
+maybe Done
+sleep 2
+shot E-3
+open http://localhost:8123/page.html
+sleep 5
+tap WAY F server file
+sleep 7
+shot F-1
+maybe Add All
+sleep 4
+shot F-2
+maybe Done
+sleep 2
+shot F-3
+tree C-end
