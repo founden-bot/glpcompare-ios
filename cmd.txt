@@ -1,0 +1,6 @@
+open http://localhost:8123/page.html
+sleep 8
+see 00-page
+tap WAY A data link
+sleep 6
+see A-1

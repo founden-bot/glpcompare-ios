@@ -1,0 +1,37 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Shot try</title>
+<style>body{font:15px -apple-system;margin:8px}.b{display:block;width:100%;box-sizing:border-box;margin:7px 0;padding:14px;font:600 17px -apple-system;text-align:center;border:1px solid #06c;border-radius:10px;color:#06c;background:#eef;text-decoration:none}#h{word-break:break-all;font:11px monospace;max-height:110px;overflow:hidden}</style>
+<div id=s></div><div id=h></div>
+<a class=b id=A>WAY A data link</a>
+<a class=b id=B>WAY B blob link</a>
+<a class=b id=C download="shot-day.ics">WAY C blob download</a>
+<button class=b id=D>WAY D location data</button>
+<a class=b id=E>WAY E worker link</a>
+<a class=b id=F>WAY F server file</a>
+<button class=b id=G>WAY G share link</button>
+<button class=b id=H>WAY H share file</button>
+<script>
+const P=new URLSearchParams(location.search), SEQ=+(P.get('seq')||0), HOUR=+(P.get('hour')||9);
+const URLR='http://localhost:8123/page.html#r=eyJ2IjoxfQ-'+'abcdefghij'.repeat(29)+'-END';
+function fold(s){let o=[];while(s.length>75){const c=o.length?74:75;o.push(s.slice(0,c));s=s.slice(c)}o.push(s);return o.join('\r\n ')}
+function ics(w){const h=String(HOUR).padStart(2,'0');return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//try//shot//EN','CALSCALE:GREGORIAN',
+'BEGIN:VEVENT','UID:weekly-'+w+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20261231T'+h+'0000','DURATION:PT15M','RRULE:FREQ=WEEKLY','SUMMARY:Shot day '+w,'URL:'+URLR,'DESCRIPTION:'+URLR,
+'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Shot day','TRIGGER:PT0M','END:VALARM','END:VEVENT',
+'BEGIN:VEVENT','UID:supply-'+w+'@try.example','DTSTAMP:20261224T100000Z','SEQUENCE:'+SEQ,'DTSTART:20270114T'+h+'0000','DURATION:PT15M','SUMMARY:Order the next supply '+w,'END:VEVENT','END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
+const data=w=>'data:text/calendar;charset=utf-8,'+encodeURIComponent(ics(w));
+const blob=w=>URL.createObjectURL(new Blob([ics(w)],{type:'text/calendar'}));
+const $=id=>document.getElementById(id);
+$('A').href=data('A'); $('B').href=blob('B'); $('C').href=blob('C');
+$('D').onclick=()=>{location.href=data('D')};
+$('E').href='/local/shot-day.ics'; $('F').href='/real.ics?seq='+SEQ+'&hour='+HOUR;
+let st={seq:SEQ,hour:HOUR,hash:'',sw:'none',share:''};
+function show(){$('s').textContent='seq '+st.seq+' hour '+st.hour+' | sw '+st.sw+' | '+st.share+' | secure '+isSecureContext;$('h').textContent='HASH len '+location.hash.length+' ends '+location.hash.slice(-8)+' : '+location.hash}
+addEventListener('hashchange',show);
+$('G').onclick=()=>{if(!navigator.share){st.share='no share';return show()}navigator.share({title:'Shot day',url:URLR}).then(()=>{st.share='shared';show()},e=>{st.share=e.name;show()})};
+$('H').onclick=()=>{const f=new File([ics('H')],'shot-day.ics',{type:'text/calendar'});if(!navigator.canShare||!navigator.canShare({files:[f]})){st.share='cannot share files';return show()}navigator.share({files:[f]}).then(()=>{st.share='shared';show()},e=>{st.share=e.name;show()})};
+(async()=>{try{await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready;
+const c=await caches.open('ics');await c.put('/local/shot-day.ics',new Response(ics('E'),{headers:{'Content-Type':'text/calendar; charset=utf-8','Content-Disposition':'inline; filename="shot-day.ics"'}}));
+if(!navigator.serviceWorker.controller)await new Promise(r=>navigator.serviceWorker.addEventListener('controllerchange',r,{once:true}));
+st.sw='ready'}catch(e){st.sw='fail '+e.name}show()})();
+show();
+</script>
