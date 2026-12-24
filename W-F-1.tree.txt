@@ -1,0 +1,179 @@
+==== Attributes: Application, 0x10419abe0, pid: 57891, label: 'Host'
+Element subtree:
+ →Application, 0x10419abe0, pid: 57891, label: 'Host'
+    Window (Main), 0x1041560a0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x10419d120, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x10419d240, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x1041a7250, {{0.0, 0.0}, {440.0, 956.0}}
+            WebView, 0x104147560, {{0.0, 0.0}, {440.0, 956.0}}
+              WebView, 0x10419d7e0, {{0.0, 0.0}, {440.0, 956.0}}
+                WebView, 0x10419d360, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x10419d480, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x10419d5a0, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x10419d6c0, {{0.0, 62.0}, {440.0, 956.0}}
+                        Other, 0x10419d900, {{0.0, 62.0}, {440.0, 860.0}}, label: 'Shot try', Focused
+                          Other, 0x10419da20, {{8.0, 70.0}, {424.0, 19.0}}, Focused
+                            StaticText, 0x10419db40, {{8.0, 70.0}, {310.0, 19.0}}, label: 'seq 0 hour 9 | sw fail TypeError | | secure true', value: seq 0 hour 9 | sw ..., Focused
+                          Other, 0x10419dc60, {{8.0, 89.0}, {424.0, 12.0}}, Focused
+                            StaticText, 0x10419dd80, {{8.0, 89.0}, {113.0, 12.0}}, label: 'HASH len 0 ends :', value: HASH len 0 ends :, Focused
+                          Link, 0x10419dea0, {{157.0, 123.0}, {126.0, 22.0}}, label: 'WAY A data link', Focused
+                            StaticText, 0x10419dfc0, {{157.0, 123.0}, {126.0, 22.0}}, label: 'WAY A data link', value: WAY A data link, Focused
+                          Link, 0x10419e0e0, {{158.0, 182.0}, {124.0, 22.0}}, label: 'WAY B blob link', Focused
+                            StaticText, 0x10419e200, {{158.0, 182.0}, {124.0, 22.0}}, label: 'WAY B blob link', value: WAY B blob link, Focused
+                          Link, 0x10419e320, {{132.0, 241.0}, {176.0, 22.0}}, label: 'WAY C blob download', Focused
+                            StaticText, 0x10419e440, {{132.0, 241.0}, {176.0, 22.0}}, label: 'WAY C blob download', value: WAY C blob download, Focused
+                          Button, 0x10419e560, {{8.0, 285.0}, {424.0, 52.0}}, label: 'WAY D location data', Focused
+                          Link, 0x10419e680, {{148.0, 359.0}, {144.0, 22.0}}, label: 'WAY E worker link', Focused
+                            StaticText, 0x10419e7a0, {{148.0, 359.0}, {144.0, 22.0}}, label: 'WAY E worker link', value: WAY E worker link, Focused
+                          Link, 0x10419e8c0, {{153.0, 418.0}, {134.0, 22.0}}, label: 'WAY F server file', Focused
+                            StaticText, 0x10419e9e0, {{153.0, 418.0}, {134.0, 22.0}}, label: 'WAY F server file', value: WAY F server file, Focused
+                          Button, 0x10419eb00, {{8.0, 462.0}, {424.0, 52.0}}, label: 'WAY G share link', Focused
+                          Button, 0x10419ec20, {{8.0, 521.0}, {424.0, 52.0}}, label: 'WAY H share file', Focused
+                Other, 0x1041922d0, {{407.0, 62.0}, {30.0, 832.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                  Other, 0x1041923f0, {{434.0, 65.0}, {3.0, 826.0}}
+                Other, 0x104192510, {{62.0, 923.0}, {316.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                  Other, 0x104192630, {{65.0, 950.0}, {310.0, 3.0}}
+                Other, 0x104192750, {{407.0, 62.0}, {30.0, 832.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                  Other, 0x104192870, {{434.0, 65.0}, {3.0, 826.0}}
+                Other, 0x104192990, {{62.0, 923.0}, {316.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                  Other, 0x104192ab0, {{65.0, 950.0}, {310.0, 3.0}}
+    Window, 0x104192bd0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x104192cf0, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x104192e10, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x10419abe0, pid: 57891, label: 'Host'
+Query chain:
+ →Find: Target Application 'try.host'
+  Output: {
+    Application, 0x104193bf0, pid: 57891, label: 'Host'
+  }
+
+==== Attributes: Application, 0x102e9f900, pid: 1567, label: ' '
+Element subtree:
+ →Application, 0x102e9f900, pid: 1567, label: ' '
+    Window, 0x102ecc390, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ecd4c0, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ecd370, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ecc7b0, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed0d70, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ecd5e0, {{157.3, 14.0}, {125.3, 36.7}}
+            Other, 0x102ecd700, {{157.3, 14.0}, {125.3, 36.7}}
+    Window, 0x102ecd820, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ecd940, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed0e90, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ed0fb0, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed10d0, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed11f0, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed1310, {{157.3, 14.0}, {125.3, 36.7}}
+                Other, 0x102ed1430, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed1550, {{158.3, 15.0}, {123.3, 34.7}}
+          Other, 0x102ed1670, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed1790, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed18b0, {{157.3, 14.0}, {125.3, 36.7}}
+            Other, 0x102ed19d0, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed1af0, {{158.0, 14.7}, {124.0, 35.3}}
+          Other, 0x102ed1c10, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed1d30, {{157.3, 14.0}, {125.3, 36.7}}
+              Other, 0x102ed1e50, {{147.3, 10.0}, {145.3, 52.0}}
+              Other, 0x102ed1f70, {{157.3, 14.0}, {125.3, 36.7}}
+                Other, 0x102ed2090, {{157.3, 14.0}, {125.3, 36.7}}
+                  Other, 0x102ed21b0, {{157.3, 14.0}, {125.3, 36.7}}
+          Other, 0x102ed22d0, {{237.0, 28.0}, {9.0, 9.0}}
+    Window, 0x102ed23f0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed2510, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed2630, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ed2750, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed2870, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2990, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2ab0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2bd0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2cf0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2e10, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed2f30, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3050, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3170, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3290, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed33b0, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ed34d0, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed35f0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3710, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3830, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed3950, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ed3a70, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed3b90, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3cb0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed3dd0, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed3ef0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed4010, {{0.0, 0.0}, {440.0, 956.0}}
+    Window (Main), 0x102ed4130, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'SBSwitcherWindow:Main'
+      Other, 0x102ed4250, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed4370, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102ed4490, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102ed45b0, {{0.0, 0.0}, {440.0, 956.0}}
+              ScrollView, 0x102ed46d0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x102ed47f0, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'AppSwitcherContentView'
+                Other, 0x102ed4910, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x102ed4a30, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x102ed4b50, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x102ed4c70, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'card:try.host:sceneID:try.host-default', label: 'Host'
+                  Other, 0x102ed4d90, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x102ed4eb0, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x102ed4fd0, {{0.0, 0.0}, {440.0, 956.0}}
+                        Other, 0x102ed50f0, {{0.0, 0.0}, {440.0, 956.0}}
+                          Other, 0x102ed5210, {{0.0, 0.0}, {440.0, 956.0}}
+                            ScrollView, 0x102ed5330, {{0.0, -478.0}, {440.0, 1434.0}}
+                              Other, 0x102ed5450, {{0.0, 0.0}, {440.0, 956.0}}
+                                Other, 0x102ed5570, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x102ed5690, {{0.0, 0.0}, {440.0, 956.0}}
+                                    Other, 0x102ed57b0, {{0.0, 0.0}, {440.0, 956.0}}
+                                      Other, 0x102ed58d0, {{0.0, 0.0}, {440.0, 956.0}}
+                                        Other, 0x102ed59f0, {{0.0, 0.0}, {440.0, 956.0}}
+                                          Other, 0x102ed5b10, {{0.0, 0.0}, {440.0, 956.0}}
+                                            Other, 0x102ed5c30, {{0.0, 0.0}, {440.0, 956.0}}
+                                              Other, 0x102ed5d50, {{0.0, 0.0}, {440.0, 956.0}}
+                                                StatusBar, 0x102ed5e70, {{0.0, 0.0}, {440.0, 54.0}}
+                                                  Other, 0x102ed5f90, {{0.0, 0.0}, {440.0, 54.0}}
+                                                    Other, 0x102ed60b0, {{0.0, 0.0}, {440.0, 54.0}}
+                                                      StaticText, 0x102ed61d0, {{64.3, 22.0}, {38.7, 21.7}}, label: '1:02 PM'
+                                                      Other, 0x102ed62f0, {{65.3, 14.7}, {36.7, 36.7}}
+                                                      Other, 0x102ed6410, {{337.7, 14.7}, {36.7, 36.7}}
+                                                      Other, 0x102ed6530, {{312.3, 25.3}, {21.7, 13.7}}, label: 'Cellular', value: No signal
+                                                      Other, 0x102ed6650, {{341.3, 25.0}, {19.7, 14.0}}, identifier: '3 of 3 Wi-Fi bars', value: SSID, 3 of 3 Wi-Fi...
+                                                      Other, 0x102ed6770, {{368.3, 25.0}, {31.3, 14.3}}, label: '100% battery power'
+                                          Other, 0x102ed6890, {{0.0, 0.0}, {440.0, 956.0}}
+                                            Other, 0x102ed69b0, {{0.0, 0.0}, {440.0, 956.0}}
+                                              Other, 0x102ed6ad0, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x102ed6bf0, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x102ed6d10, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x102ed6e30, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x102ed6f50, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x102ed7070, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x102ed7190, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed72b0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed73d0, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed74f0, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed7610, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed7730, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed7850, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed7970, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed7a90, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102ed7bb0, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed7cd0, {{0.0, 0.0}, {146.7, 318.7}}
+      Other, 0x102ed7df0, {{0.0, 0.0}, {146.7, 318.7}}
+        Other, 0x102ed7f10, {{0.0, 0.0}, {146.7, 318.7}}
+    Window, 0x102ed8030, {{0.0, 0.0}, {440.0, 956.0}}
+      StatusBar, 0x102ed8150, {{0.0, 0.0}, {440.0, 54.0}}
+    Window, 0x102ed8270, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed8390, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed84b0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed85d0, {{0.0, 0.0}, {440.0, 956.0}}
+    Window, 0x102ed86f0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102ed8810, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x102e9f900, pid: 1567, label: ' '
+Query chain:
+ →Find: Application 'com.apple.springboard'
+  Output: {
+    Application, 0x104267f70, pid: 1567, label: ' '
+  }
+

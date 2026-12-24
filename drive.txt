@@ -1,0 +1,71 @@
+ready, iOS 26.2, iPhone 17 Pro Max
+1> launch sfvc http://localhost:8123/page.html
+1> sleep 10
+1> shot S-C-0
+1> tap WAY C blob download
+  tapped [WAY C blob download]
+1> sleep 9
+1> see S-C-1
+1> maybe Add All
+  tapped [Add All]
+1> sleep 5
+1> see S-C-2
+1> launch sfvc http://localhost:8123/page.html
+1> sleep 10
+1> shot S-B-0
+1> tap WAY B blob link
+  tapped [WAY B blob link]
+1> sleep 9
+1> see S-B-1
+1> maybe Add All
+  tapped [Add All]
+1> sleep 5
+1> see S-B-2
+1> launch sfvc http://localhost:8123/page.html
+ISSUE `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+1> sleep 10
+1> shot S-F-0
+1> tap WAY F server file
+  tapped [WAY F server file]
+1> sleep 9
+1> see S-F-1
+1> maybe Add All
+  tapped [Add All]
+1> sleep 5
+1> see S-F-2
+1> launch wk http://localhost:8123/page.html
+ISSUE `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+1> sleep 10
+1> shot W-C-0
+1> tap WAY C blob download
+  tapped [WAY C blob download]
+1> sleep 9
+1> see W-C-1
+1> maybe Add All
+  NOT FOUND Add All
+1> sleep 5
+1> see W-C-2
+1> launch wk http://localhost:8123/page.html
+ISSUE `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+1> sleep 10
+1> shot W-B-0
+1> tap WAY B blob link
+  tapped [WAY B blob link]
+1> sleep 9
+1> see W-B-1
+1> maybe Add All
+  NOT FOUND Add All
+1> sleep 5
+1> see W-B-2
+1> launch wk http://localhost:8123/page.html
+1> sleep 10
+1> shot W-F-0
+1> tap WAY F server file
+  tapped [WAY F server file]
+1> sleep 9
+1> see W-F-1
+1> maybe Add All
+  NOT FOUND Add All
+1> sleep 5
+1> see W-F-2
+batch 1 done

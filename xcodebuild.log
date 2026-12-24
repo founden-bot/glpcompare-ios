@@ -1,0 +1,274 @@
+Command line invocation:
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Try.xcodeproj -scheme Try -destination "platform=iOS Simulator,id=4F60AE27-106E-4044-91EA-CF82B8ACCBAB" -derivedDataPath /tmp/dd "-only-testing:Robot/Drive" -parallel-testing-enabled NO -test-timeouts-enabled NO
+
+2026-12-24 12:56:46.661283+0000 Robot-Runner[48977:127909] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-24 12:56:51.559.
+Test Suite 'Robot.xctest' started at 2026-12-24 12:56:51.563.
+Test Suite 'Drive' started at 2026-12-24 12:56:51.563.
+Test Case '-[Robot.Drive testDrive]' started.
+    t =     0.05s Start Test at 2026-12-24 12:56:51.612
+    t =     0.84s Set Up
+    t =     0.86s Terminate try.host:0
+    t =     0.86s Open try.host
+    t =     0.87s     Launch try.host
+    t =    21.78s         Setting up automation session
+    t =    29.44s         Wait for try.host to idle
+    t =    56.84s Checking existence of `Button (First Match)`
+    t =    65.04s Checking existence of `Link (First Match)`
+    t =    65.27s Checking existence of `Cell (First Match)`
+    t =    65.80s Checking existence of `Any (First Match)`
+    t =    73.36s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY C blob download" OR identifier == "WAY C blob download"'
+    t =    73.56s Checking existence of `Any (Element at index 0)`
+    t =    73.75s Find the Any (Element at index 0)
+    t =    74.09s Find the "WAY C blob download" Link
+    t =    74.32s Tap "WAY C blob download" Link
+    t =    74.32s     Wait for try.host to idle
+    t =    74.33s     Find the "WAY C blob download" Link
+    t =    74.55s     Check for interrupting elements affecting "WAY C blob download" Link
+    t =    75.08s     Synthesize event
+    t =    75.66s     Wait for try.host to idle
+    t =    86.06s Requesting snapshot of accessibility hierarchy for app with pid 49087
+    t =    87.29s Requesting snapshot of accessibility hierarchy for app with pid 49087
+    t =    87.51s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =    90.81s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =    91.35s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =    93.34s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =    93.70s Checking existence of `Button (First Match)`
+    t =    93.86s Get all elements bound by index for: Elements matching predicate 'label ==[c] "Add All" OR identifier == "Add All"'
+    t =    94.00s Checking existence of `Button (Element at index 0)`
+    t =    94.14s Find the Button (Element at index 0)
+    t =    94.37s Find the "Add All" Button
+    t =    94.53s Tap "Add All" Button
+    t =    94.53s     Wait for try.host to idle
+    t =    94.54s     Find the "Add All" Button
+    t =    94.72s     Check for interrupting elements affecting "Add All" Button
+    t =    94.87s     Synthesize event
+    t =    95.54s     Wait for try.host to idle
+    t =   102.25s Requesting snapshot of accessibility hierarchy for app with pid 49087
+    t =   103.19s Requesting snapshot of accessibility hierarchy for app with pid 49087
+    t =   103.37s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   106.37s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   106.68s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   108.27s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   108.48s Terminate try.host:49087
+    t =   110.56s Open try.host
+    t =   110.56s     Launch try.host
+    t =   113.88s         Setting up automation session
+    t =   120.09s         Wait for try.host to idle
+    t =   133.85s Checking existence of `Button (First Match)`
+    t =   134.09s Checking existence of `Link (First Match)`
+    t =   134.28s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY B blob link" OR identifier == "WAY B blob link"'
+    t =   134.45s Checking existence of `Link (Element at index 0)`
+    t =   134.62s Find the Link (Element at index 0)
+    t =   134.89s Find the "WAY B blob link" Link
+    t =   135.08s Tap "WAY B blob link" Link
+    t =   135.08s     Wait for try.host to idle
+    t =   135.09s     Find the "WAY B blob link" Link
+    t =   135.27s     Check for interrupting elements affecting "WAY B blob link" Link
+    t =   135.44s     Synthesize event
+    t =   135.82s     Wait for try.host to idle
+    t =   145.58s Requesting snapshot of accessibility hierarchy for app with pid 50436
+    t =   146.40s Requesting snapshot of accessibility hierarchy for app with pid 50436
+    t =   146.63s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   148.88s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   149.26s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   150.70s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   150.89s Checking existence of `Button (First Match)`
+    t =   151.05s Get all elements bound by index for: Elements matching predicate 'label ==[c] "Add All" OR identifier == "Add All"'
+    t =   151.23s Checking existence of `Button (Element at index 0)`
+    t =   151.37s Find the Button (Element at index 0)
+    t =   151.55s Find the "Add All" Button
+    t =   151.69s Tap "Add All" Button
+    t =   151.69s     Wait for try.host to idle
+    t =   151.70s     Find the "Add All" Button
+    t =   151.84s     Check for interrupting elements affecting "Add All" Button
+    t =   151.99s     Synthesize event
+    t =   152.36s     Wait for try.host to idle
+    t =   158.24s Requesting snapshot of accessibility hierarchy for app with pid 50436
+    t =   158.91s Requesting snapshot of accessibility hierarchy for app with pid 50436
+    t =   159.08s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   160.90s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   161.57s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   163.05s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   163.24s Terminate try.host:50436
+    t =   164.29s Open try.host
+    t =   164.30s     Launch try.host
+    t =   166.00s         Setting up automation session
+    t =   170.92s         Wait for try.host to idle
+    t =   184.14s Checking existence of `Button (First Match)`
+    t =   184.38s Checking existence of `Link (First Match)`
+    t =   184.55s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY F server file" OR identifier == "WAY F server file"'
+    t =   184.72s Checking existence of `Link (Element at index 0)`
+    t =   184.86s Find the Link (Element at index 0)
+    t =   185.08s Find the "WAY F server file" Link
+    t =   185.23s Tap "WAY F server file" Link
+    t =   185.23s     Wait for try.host to idle
+    t =   185.24s     Find the "WAY F server file" Link
+    t =   185.39s     Check for interrupting elements affecting "WAY F server file" Link
+    t =   185.57s     Synthesize event
+    t =   185.98s     Wait for try.host to idle
+    t =   196.49s Requesting snapshot of accessibility hierarchy for app with pid 52217
+    t =   197.34s Requesting snapshot of accessibility hierarchy for app with pid 52217
+    t =   197.57s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   199.47s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   199.85s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   201.25s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   201.44s Checking existence of `Button (First Match)`
+    t =   201.67s Get all elements bound by index for: Elements matching predicate 'label ==[c] "Add All" OR identifier == "Add All"'
+    t =   201.84s Checking existence of `Button (Element at index 0)`
+    t =   201.99s Find the Button (Element at index 0)
+    t =   202.22s Find the "Add All" Button
+    t =   202.36s Tap "Add All" Button
+    t =   202.36s     Wait for try.host to idle
+    t =   202.38s     Find the "Add All" Button
+    t =   202.53s     Check for interrupting elements affecting "Add All" Button
+    t =   202.70s     Synthesize event
+    t =   203.10s     Wait for try.host to idle
+    t =   208.67s Requesting snapshot of accessibility hierarchy for app with pid 52217
+    t =   209.32s Requesting snapshot of accessibility hierarchy for app with pid 52217
+    t =   209.48s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   211.31s Requesting snapshot of accessibility hierarchy for app with pid 49122
+    t =   211.67s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   213.27s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   213.50s Terminate try.host:52217
+    t =   214.62s Open try.host
+    t =   214.63s     Launch try.host
+    t =   216.92s         Setting up automation session
+    t =   222.04s         Wait for try.host to idle
+    t =   235.43s Checking existence of `Button (First Match)`
+    t =   235.57s Checking existence of `Link (First Match)`
+    t =   235.73s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY C blob download" OR identifier == "WAY C blob download"'
+    t =   235.83s Checking existence of `Link (Element at index 0)`
+    t =   235.90s Find the Link (Element at index 0)
+    t =   236.02s Find the "WAY C blob download" Link
+    t =   236.12s Tap "WAY C blob download" Link
+    t =   236.12s     Wait for try.host to idle
+    t =   236.13s     Find the "WAY C blob download" Link
+    t =   236.20s     Check for interrupting elements affecting "WAY C blob download" Link
+    t =   236.30s     Synthesize event
+    t =   236.64s     Wait for try.host to idle
+    t =   246.56s Requesting snapshot of accessibility hierarchy for app with pid 54003
+    t =   247.46s Requesting snapshot of accessibility hierarchy for app with pid 54003
+    t =   247.58s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   249.46s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   249.66s Checking existence of `Button (First Match)`
+    t =   249.78s Checking existence of `Link (First Match)`
+    t =   249.87s Checking existence of `Cell (First Match)`
+    t =   249.98s Checking existence of `Any (First Match)`
+    t =   250.10s Checking existence of `Button (First Match)`
+    t =   250.39s Checking existence of `Link (First Match)`
+    t =   250.67s Checking existence of `Cell (First Match)`
+    t =   251.08s Checking existence of `Any (First Match)`
+    t =   251.50s Checking existence of `Button (First Match)`
+    t =   251.64s Checking existence of `Link (First Match)`
+    t =   251.73s Checking existence of `Cell (First Match)`
+    t =   251.88s Checking existence of `Any (First Match)`
+    t =   251.99s Checking existence of `Button (First Match)`
+    t =   252.27s Checking existence of `Link (First Match)`
+    t =   252.55s Checking existence of `Cell (First Match)`
+    t =   252.82s Checking existence of `Any (First Match)`
+    t =   258.75s Requesting snapshot of accessibility hierarchy for app with pid 54003
+    t =   259.49s Requesting snapshot of accessibility hierarchy for app with pid 54003
+    t =   259.62s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   260.90s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   261.11s Terminate try.host:54003
+    t =   262.17s Open try.host
+    t =   262.18s     Launch try.host
+    t =   263.70s         Setting up automation session
+    t =   267.65s         Wait for try.host to idle
+    t =   281.01s Checking existence of `Button (First Match)`
+    t =   281.13s Checking existence of `Link (First Match)`
+    t =   281.24s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY B blob link" OR identifier == "WAY B blob link"'
+    t =   281.30s Checking existence of `Link (Element at index 0)`
+    t =   281.39s Find the Link (Element at index 0)
+    t =   281.49s Find the "WAY B blob link" Link
+    t =   281.57s Tap "WAY B blob link" Link
+    t =   281.57s     Wait for try.host to idle
+    t =   281.58s     Find the "WAY B blob link" Link
+    t =   281.65s     Check for interrupting elements affecting "WAY B blob link" Link
+    t =   281.72s     Synthesize event
+    t =   282.08s     Wait for try.host to idle
+    t =   292.00s Requesting snapshot of accessibility hierarchy for app with pid 56092
+    t =   292.66s Requesting snapshot of accessibility hierarchy for app with pid 56092
+    t =   292.75s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   293.88s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   294.07s Checking existence of `Button (First Match)`
+    t =   294.19s Checking existence of `Link (First Match)`
+    t =   294.31s Checking existence of `Cell (First Match)`
+    t =   294.41s Checking existence of `Any (First Match)`
+    t =   294.56s Checking existence of `Button (First Match)`
+    t =   294.82s Checking existence of `Link (First Match)`
+    t =   295.17s Checking existence of `Cell (First Match)`
+    t =   295.47s Checking existence of `Any (First Match)`
+    t =   295.90s Checking existence of `Button (First Match)`
+    t =   296.01s Checking existence of `Link (First Match)`
+    t =   296.13s Checking existence of `Cell (First Match)`
+    t =   296.27s Checking existence of `Any (First Match)`
+    t =   296.41s Checking existence of `Button (First Match)`
+    t =   296.70s Checking existence of `Link (First Match)`
+    t =   296.92s Checking existence of `Cell (First Match)`
+    t =   297.18s Checking existence of `Any (First Match)`
+    t =   303.77s Requesting snapshot of accessibility hierarchy for app with pid 56092
+    t =   304.94s Requesting snapshot of accessibility hierarchy for app with pid 56092
+    t =   305.14s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   307.20s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   307.43s Terminate try.host:56092
+    t =   308.44s Open try.host
+    t =   308.44s     Launch try.host
+    t =   312.31s         Setting up automation session
+    t =   319.39s         Wait for try.host to idle
+    t =   333.26s Checking existence of `Button (First Match)`
+    t =   333.50s Checking existence of `Link (First Match)`
+    t =   333.63s Get all elements bound by index for: Elements matching predicate 'label ==[c] "WAY F server file" OR identifier == "WAY F server file"'
+    t =   333.80s Checking existence of `Link (Element at index 0)`
+    t =   333.90s Find the Link (Element at index 0)
+    t =   334.06s Find the "WAY F server file" Link
+    t =   334.14s Tap "WAY F server file" Link
+    t =   334.15s     Wait for try.host to idle
+    t =   334.15s     Find the "WAY F server file" Link
+    t =   334.23s     Check for interrupting elements affecting "WAY F server file" Link
+    t =   334.36s     Synthesize event
+    t =   334.72s     Wait for try.host to idle
+    t =   345.15s Requesting snapshot of accessibility hierarchy for app with pid 57891
+    t =   346.44s Requesting snapshot of accessibility hierarchy for app with pid 57891
+    t =   346.60s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   348.32s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   348.62s Checking existence of `Button (First Match)`
+    t =   348.77s Checking existence of `Link (First Match)`
+    t =   348.87s Checking existence of `Cell (First Match)`
+    t =   349.06s Checking existence of `Any (First Match)`
+    t =   349.29s Checking existence of `Button (First Match)`
+    t =   349.61s Checking existence of `Link (First Match)`
+    t =   349.97s Checking existence of `Cell (First Match)`
+    t =   350.30s Checking existence of `Any (First Match)`
+    t =   350.85s Checking existence of `Button (First Match)`
+    t =   350.98s Checking existence of `Link (First Match)`
+    t =   351.13s Checking existence of `Cell (First Match)`
+    t =   351.23s Checking existence of `Any (First Match)`
+    t =   351.39s Checking existence of `Button (First Match)`
+    t =   351.73s Checking existence of `Link (First Match)`
+    t =   352.17s Checking existence of `Cell (First Match)`
+    t =   352.67s Checking existence of `Any (First Match)`
+    t =   360.08s Requesting snapshot of accessibility hierarchy for app with pid 57891
+    t =   361.25s Requesting snapshot of accessibility hierarchy for app with pid 57891
+    t =   361.38s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   362.95s Requesting snapshot of accessibility hierarchy for app with pid 1567
+    t =   397.25s Tear Down
+Test Case '-[Robot.Drive testDrive]' passed (399.007 seconds).
+Test Suite 'Drive' passed at 2026-12-24 13:03:30.620.
+	 Executed 1 test, with 0 failures (0 unexpected) in 399.007 (399.056) seconds
+Test Suite 'Robot.xctest' passed at 2026-12-24 13:03:30.624.
+	 Executed 1 test, with 0 failures (0 unexpected) in 399.007 (399.061) seconds
+Test Suite 'Selected tests' passed at 2026-12-24 13:03:30.626.
+	 Executed 1 test, with 0 failures (0 unexpected) in 399.007 (399.067) seconds
+2026-12-24 13:03:32.880 xcodebuild[47834:125122] [MT] IDETestOperationsObserverDebug: 414.784 elapsed -- Testing started completed.
+2026-12-24 13:03:32.880 xcodebuild[47834:125122] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 13:03:32.880 xcodebuild[47834:125122] [MT] IDETestOperationsObserverDebug: 414.784 sec, +414.784 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-Try-2026.12.24_12-56-36-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
