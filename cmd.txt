@@ -1,10 +1,24 @@
-open http://localhost:8123/page.html?seq=1&hour=10&n=3
+open http://localhost:8123/page.html?seq=1&hour=10&n=4
 sleep 6
 tap WAY A data link
-sleep 8
-see A-again-3
-tap Add All
-sleep 8
-see A-again-4
+sleep 7
+tap Shot day A
+sleep 5
+see again-detail
+xy 0.11 0.095
+sleep 3
+see again-back
 maybe Done
 sleep 3
+open calshow:820400400
+sleep 10
+maybe Continue
+sleep 3
+maybe Don’t Allow
+sleep 3
+open calshow:820400400
+sleep 6
+see cal-day
+tap Shot day F
+sleep 5
+see cal-event
