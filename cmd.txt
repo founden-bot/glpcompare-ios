@@ -1,12 +1,41 @@
-open http://localhost:8123/page.html
+open http://localhost:8123/page.html?n=1
 sleep 5
 tap WAY G share link
+sleep 14
+see G-2
+tap More
 sleep 6
-see G-1
-maybe Close
+see G-3
+xy 0.5 0.08
 sleep 3
-open http://localhost:8123/page.html
+xy 0.5 0.08
+sleep 3
+open http://localhost:8123/page.html?n=2
 sleep 5
 tap WAY H share file
+sleep 8
+tap More
 sleep 6
-see H-1
+see H-2
+xy 0.5 0.08
+sleep 3
+xy 0.5 0.08
+sleep 3
+open http://localhost:8123/page.html?seq=1&hour=10
+sleep 6
+tap WAY A data link
+sleep 7
+see A-again-1
+maybe Add All
+sleep 4
+see A-again-2
+maybe Done
+sleep 3
+open http://localhost:8123/page.html?tag=x
+sleep 6
+tap WAY F server file
+sleep 7
+shot Fx-1
+maybe Done
+sleep 3
+shot Fx-2
